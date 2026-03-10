@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Users - Profile</title>
+</head>
+<body>
+    <h1>Приложение Users - Страница Profile</h1>
+
+    <nav>
+        <ul>
+            <!-- Mainapp -->
+            <li><a href="{% url 'blog:home' %}">Blog - Home</a></li>
+            <li><a href="{% url 'blog:about' %}">Blog - About</a></li>
+            <li><a href="{% url 'blog:contact' %}">Blog - Contact</a></li>
+
+            <!-- Shop -->
+            <li><a href="{% url 'shop:products' %}">Shop - Products</a></li>
+            <li><a href="{% url 'shop:product_detail' %}">Shop - Product Detail</a></li>
+            <li><a href="{% url 'shop:cart' %}">Shop - Cart</a></li>
+
+            <!-- Users -->
+            <li><a href="{% url 'users:login' %}">Users - Login</a></li>
+            <li><a href="{% url 'users:register' %}">Users - Register</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
